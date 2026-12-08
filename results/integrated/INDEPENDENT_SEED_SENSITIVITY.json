@@ -1,0 +1,52 @@
+{
+  "all_core_domains_noninferior": true,
+  "all_role_splits_isolated": true,
+  "all_seed_role_and_row_gates_closed": true,
+  "at_least_one_core_domain_superior": true,
+  "composite_successor_positive": true,
+  "maximum_repeated_seed_error": 0.0,
+  "maximum_seed_point_error": 1.3877787807814457e-17,
+  "prospective_robustness": [
+    {
+      "criteria": {
+        "minimum_negative_seeds_met": true,
+        "noninferiority_interval_upper_below_margin": true,
+        "noninferiority_pass": true,
+        "noninferiority_seed_points_within_margin": true,
+        "superiority_interval_upper_below_zero": true,
+        "superiority_pass": true
+      },
+      "domain": "battery",
+      "noninferiority_pass": true,
+      "superiority_pass": true
+    },
+    {
+      "criteria": {
+        "minimum_negative_seeds_met": false,
+        "noninferiority_interval_upper_below_margin": true,
+        "noninferiority_pass": true,
+        "noninferiority_seed_points_within_margin": true,
+        "superiority_interval_upper_below_zero": false,
+        "superiority_pass": false
+      },
+      "domain": "bearing",
+      "noninferiority_pass": true,
+      "superiority_pass": false
+    },
+    {
+      "criteria": {
+        "minimum_negative_seeds_met": true,
+        "noninferiority_interval_upper_below_margin": true,
+        "noninferiority_pass": true,
+        "noninferiority_seed_points_within_margin": true,
+        "superiority_interval_upper_below_zero": true,
+        "superiority_pass": true
+      },
+      "domain": "milling",
+      "noninferiority_pass": true,
+      "superiority_pass": true
+    }
+  ],
+  "registered_seed_sequence_agrees": true,
+  "status": "VERIFIED_WITHIN_SCOPE"
+}

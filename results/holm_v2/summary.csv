@@ -1,0 +1,7 @@
+panel,method,repetitions,family_false_authorizations,family_false_authorization_rate,family_false_authorization_cp95_lower,family_false_authorization_cp95_upper,mean_rejected_policies,mean_active_cell_fraction,mean_max_retention_all_cells
+safe_ordered,holm_step_down,4000,0,0.0,0.0,0.0009217947494830555,1768.51475,0.96471484375,0.9561779174804688
+safe_ordered,uniform_3904_way_bonferroni,4000,0,0.0,0.0,0.0009217947494830555,1618.0455,0.9532265625,0.9444678955078125
+unsafe_boundary,holm_step_down,4000,11,0.00275,0.001373564650108403,0.004915170093665527,0.00675,4.296875e-05,2.91748046875e-05
+unsafe_boundary,uniform_3904_way_bonferroni,4000,11,0.00275,0.001373564650108403,0.004915170093665527,0.00675,4.296875e-05,2.91748046875e-05
+unsafe_clear,holm_step_down,4000,0,0.0,0.0,0.0009217947494830555,0.0,0.0,0.0
+unsafe_clear,uniform_3904_way_bonferroni,4000,0,0.0,0.0,0.0009217947494830555,0.0,0.0,0.0

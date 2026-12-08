@@ -1,0 +1,4 @@
+initial_failures,initial_accepted,design_risk,additional_units,final_maximum_failures,exact_success_probability,simulated_success_probability,absolute_validation_error
+1,20,0.05,2,1,0.9025,0.90295,0.00045000000000006146
+2,20,0.1,56,9,0.8066476361270136,0.8066,4.7636127013639395e-05
+3,30,0.1,39,8,0.8097407679992535,0.8128,0.0030592320007464258

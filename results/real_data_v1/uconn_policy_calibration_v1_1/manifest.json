@@ -1,0 +1,17 @@
+{
+  "files": {
+    "calibration_summary.json": "ac2133371cdd7f87a3e3f68951af39ef509c6c53950a155043ecd1b817c99af6",
+    "cell_results.csv": "f818cdc6300e0bac10f85bcbcc75a90c0f243b5c315692ffe2ed7e7c8c32eef1"
+  },
+  "historical_digests": {
+    "protocol_sha256": "1ebee3cc9055d266817d38bc7d2c4be620761921f691c23923c685f3bd9f13ea",
+    "runner_sha256": "a3d7c97abedd07b64335968463f96bedf8f574813d15bcff6d40bbbaf6786860"
+  },
+  "input_sha256": {
+    "outcomes": "c86bfde3b8a9c794da97e4fac5f6a7fad6e2c70ba08b10d1ed9a25c40f7eee91",
+    "predictions": "044fa81bd0c7a64db5f4af5f3ebafbb95b7273a4bfb6261b80ddc8da1f83bde2"
+  },
+  "protocol_id": "FARC-R5-UCONN-POLICY-CALIBRATION-V1.1",
+  "protocol_sha256": "c92478169a915f419fa413ecc4a4c95610a6ef9bbcb63daf8ff5fd1b388aac9d",
+  "runner_sha256": "88a9b85cee99aac957e3e102e48d675d8b2d39f9ec5dbe2c55c1f1a349e32ba7"
+}

@@ -1,0 +1,12 @@
+{
+  "files": {
+    "certification_power.csv": "95a87cc975e0b2e5aa2bf0193265da823d1420452cb0b9e1d50dedae60dbde43",
+    "predictive_planning_validation.csv": "be5605615f1c9c29c7fc2170ae05179ef11c0bd8a4a30f4f837cbd80dc24db8b",
+    "tv_sharpness.csv": "9152774f9bd5ce24b83f130e7e1798b62f8b247cdc865037c9425e7072e822ca"
+  },
+  "maximum_planning_validation_error": 0.0030592320007464258,
+  "maximum_sharpness_slack": 0.0,
+  "planning_validation_repetitions": 20000,
+  "planning_validation_seed": 943013,
+  "protocol_id": "FARC-R5-THEORY-EXPERIMENT-V3"
+}

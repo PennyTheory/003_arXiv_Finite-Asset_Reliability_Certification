@@ -1,0 +1,264 @@
+{
+  "all_core_domains_noninferior": true,
+  "all_role_splits_isolated": true,
+  "at_least_one_core_domain_superior": true,
+  "composite_successor_positive": true,
+  "prospective_robustness": [
+    {
+      "criteria": {
+        "minimum_negative_seeds_met": true,
+        "noninferiority_interval_upper_below_margin": true,
+        "noninferiority_pass": true,
+        "noninferiority_seed_points_within_margin": true,
+        "superiority_interval_upper_below_zero": true,
+        "superiority_pass": true
+      },
+      "domain": "battery",
+      "noninferiority_pass": true,
+      "seed_point_estimates": [
+        -0.02252252252252252,
+        -0.02027027027027027,
+        -0.03288288288288288,
+        -0.04279279279279281
+      ],
+      "superiority_pass": true
+    },
+    {
+      "criteria": {
+        "minimum_negative_seeds_met": false,
+        "noninferiority_interval_upper_below_margin": true,
+        "noninferiority_pass": true,
+        "noninferiority_seed_points_within_margin": true,
+        "superiority_interval_upper_below_zero": false,
+        "superiority_pass": false
+      },
+      "domain": "bearing",
+      "noninferiority_pass": true,
+      "seed_point_estimates": [
+        0.0015625000000000005,
+        -0.0046875,
+        -0.0046875,
+        0.0
+      ],
+      "superiority_pass": false
+    },
+    {
+      "criteria": {
+        "minimum_negative_seeds_met": true,
+        "noninferiority_interval_upper_below_margin": true,
+        "noninferiority_pass": true,
+        "noninferiority_seed_points_within_margin": true,
+        "superiority_interval_upper_below_zero": true,
+        "superiority_pass": true
+      },
+      "domain": "milling",
+      "noninferiority_pass": true,
+      "seed_point_estimates": [
+        -0.013841728956429692,
+        0.0010986766840249981,
+        -0.010007415691602817,
+        -0.009959384886824888
+      ],
+      "superiority_pass": true
+    }
+  ],
+  "repeated_seed_effects": [
+    {
+      "break_even_acquisition_cost": 0.029617117117117123,
+      "confidence_level": 0.95,
+      "core_domain": true,
+      "domain": "battery",
+      "mean_protected_enhanced_minus_anchor": -0.029617117117117123,
+      "physical_units": 111,
+      "seed_count": 4,
+      "unit_cluster_bootstrap_interval": [
+        -0.04177927927927928,
+        -0.01711711711711712
+      ]
+    },
+    {
+      "break_even_acquisition_cost": 0.0019531249999999998,
+      "confidence_level": 0.95,
+      "core_domain": true,
+      "domain": "bearing",
+      "mean_protected_enhanced_minus_anchor": -0.0019531249999999998,
+      "physical_units": 32,
+      "seed_count": 4,
+      "unit_cluster_bootstrap_interval": [
+        -0.009375,
+        0.0062499999999999995
+      ]
+    },
+    {
+      "break_even_acquisition_cost": 0.008177463212708099,
+      "confidence_level": 0.95,
+      "core_domain": true,
+      "domain": "milling",
+      "mean_protected_enhanced_minus_anchor": -0.008177463212708099,
+      "physical_units": 14,
+      "seed_count": 4,
+      "unit_cluster_bootstrap_interval": [
+        -0.015127275884255297,
+        -0.0017188491879424677
+      ]
+    }
+  ],
+  "seeds": [
+    {
+      "core_directions_all_negative": false,
+      "effects": [
+        {
+          "bootstrap_interval": [
+            -0.041891891891891894,
+            0.0004504504504504468
+          ],
+          "domain": "battery",
+          "physical_units": 111,
+          "protected_enhanced_minus_anchor": -0.02252252252252252
+        },
+        {
+          "bootstrap_interval": [
+            -0.017187499999999998,
+            0.020312499999999997
+          ],
+          "domain": "bearing",
+          "physical_units": 32,
+          "protected_enhanced_minus_anchor": 0.0015625000000000005
+        },
+        {
+          "bootstrap_interval": [
+            -0.028511604529247603,
+            2.81109216184423e-05
+          ],
+          "domain": "milling",
+          "physical_units": 14,
+          "protected_enhanced_minus_anchor": -0.013841728956429692
+        }
+      ],
+      "physical_unit_overlap_count": 0,
+      "reachable_actions": [
+        "CONTINUE",
+        "INTERVENE",
+        "REFUSE"
+      ],
+      "seed": 240805
+    },
+    {
+      "core_directions_all_negative": false,
+      "effects": [
+        {
+          "bootstrap_interval": [
+            -0.03333333333333333,
+            -0.00720720720720721
+          ],
+          "domain": "battery",
+          "physical_units": 111,
+          "protected_enhanced_minus_anchor": -0.02027027027027027
+        },
+        {
+          "bootstrap_interval": [
+            -0.014062499999999999,
+            0.0
+          ],
+          "domain": "bearing",
+          "physical_units": 32,
+          "protected_enhanced_minus_anchor": -0.0046875
+        },
+        {
+          "bootstrap_interval": [
+            -0.0006968641114982585,
+            0.003754057017976758
+          ],
+          "domain": "milling",
+          "physical_units": 14,
+          "protected_enhanced_minus_anchor": 0.0010986766840249981
+        }
+      ],
+      "physical_unit_overlap_count": 0,
+      "reachable_actions": [
+        "CONTINUE",
+        "INTERVENE",
+        "REFUSE"
+      ],
+      "seed": 240806
+    },
+    {
+      "core_directions_all_negative": true,
+      "effects": [
+        {
+          "bootstrap_interval": [
+            -0.04864864864864866,
+            -0.01711711711711712
+          ],
+          "domain": "battery",
+          "physical_units": 111,
+          "protected_enhanced_minus_anchor": -0.03288288288288288
+        },
+        {
+          "bootstrap_interval": [
+            -0.01875,
+            0.009375
+          ],
+          "domain": "bearing",
+          "physical_units": 32,
+          "protected_enhanced_minus_anchor": -0.0046875
+        },
+        {
+          "bootstrap_interval": [
+            -0.02576998544423246,
+            0.0026252110444900494
+          ],
+          "domain": "milling",
+          "physical_units": 14,
+          "protected_enhanced_minus_anchor": -0.010007415691602817
+        }
+      ],
+      "physical_unit_overlap_count": 0,
+      "reachable_actions": [
+        "CONTINUE",
+        "INTERVENE",
+        "REFUSE"
+      ],
+      "seed": 240807
+    },
+    {
+      "core_directions_all_negative": false,
+      "effects": [
+        {
+          "bootstrap_interval": [
+            -0.060810810810810814,
+            -0.02477477477477478
+          ],
+          "domain": "battery",
+          "physical_units": 111,
+          "protected_enhanced_minus_anchor": -0.04279279279279281
+        },
+        {
+          "bootstrap_interval": [
+            -0.014062499999999999,
+            0.014062499999999999
+          ],
+          "domain": "bearing",
+          "physical_units": 32,
+          "protected_enhanced_minus_anchor": 0.0
+        },
+        {
+          "bootstrap_interval": [
+            -0.022786000558581203,
+            0.0011248550359741307
+          ],
+          "domain": "milling",
+          "physical_units": 14,
+          "protected_enhanced_minus_anchor": -0.009959384886824888
+        }
+      ],
+      "physical_unit_overlap_count": 0,
+      "reachable_actions": [
+        "CONTINUE",
+        "INTERVENE",
+        "REFUSE"
+      ],
+      "seed": 240808
+    }
+  ]
+}

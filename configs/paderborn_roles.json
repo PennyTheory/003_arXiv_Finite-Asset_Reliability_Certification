@@ -1,0 +1,19 @@
+{
+  "protocol_id": "FARC-R5-PADERBORN-SIGNAL-AUDIT-V1",
+  "statistical_unit": "physical_bearing",
+  "role_selection_basis": "frozen ontology-balanced assignment made before HDF5 signal access",
+  "development": [
+    "K001", "K003", "K005",
+    "KA01", "KA05", "KA07", "KA09", "KI03", "KI07",
+    "KA04", "KA16", "KA30", "KB24", "KI04", "KI16", "KI18", "KI21"
+  ],
+  "policy_calibration_external": [
+    "K002", "K004", "K006",
+    "KA03", "KA06", "KA08", "KI01", "KI05", "KI08",
+    "KA15", "KA22", "KB23", "KB27", "KI14", "KI17"
+  ],
+  "locked_evaluation": [],
+  "ood": [],
+  "excluded": [],
+  "nested_units": ["condition", "recording", "repeat", "time_sample", "future_window"]
+}

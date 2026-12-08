@@ -1,0 +1,29 @@
+{
+  "certifiable_policy": "enhanced_capacity_dcir",
+  "dataset": "UConn-ISU-ILCC LFP/Gr",
+  "delta": 0.05,
+  "descriptive_comparator": "anchor_capacity",
+  "expected_units": 15,
+  "failure_definition": "absolute RPT10 capacity prediction error strictly greater than 0.06 Ah",
+  "failure_tolerance_ah": 0.06,
+  "forbidden_changes": [
+    "model",
+    "prediction",
+    "role",
+    "retention",
+    "failure tolerance",
+    "target risk",
+    "delta",
+    "locked opening rule"
+  ],
+  "interval": "one-sided 95% Clopper-Pearson upper bound",
+  "locked_opening_gate": "positive_certificate_gate",
+  "positive_certificate_gate": "enhanced one-sided 95% Clopper-Pearson upper bound is at most 0.20 and exact lower-tail p-value is at most 0.05",
+  "procedural_limitation": "Four policy-calibration outcome rows were previewed after the rules and predictions were frozen and before the calibration runner was frozen. Locked and out-of-domain outcomes were unopened at the calibration stage.",
+  "protocol_id": "FARC-R5-UCONN-POLICY-CALIBRATION-V1.1",
+  "retention": 1.0,
+  "role": "policy_calibration",
+  "statistical_unit": "physical battery cell",
+  "target_failure_risk": 0.2,
+  "test": "one-sided exact binomial lower-tail p-value at boundary risk"
+}

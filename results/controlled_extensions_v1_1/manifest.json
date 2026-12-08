@@ -1,0 +1,13 @@
+{
+  "files": {
+    "controlled_family_repetitions.csv": "924c07655c2bd680383e708ce5625c9666b3e8226ca00ff4be0c0cff67639129",
+    "controlled_summary.csv": "b4736d7ed464e2ad6716c1db8256304496422d772417a2f7ea7879818a217f0f",
+    "exact_power_frontier.csv": "3fdc86b9806b4e140b2c051ac6b2c2f47cc6faf19b932f7d9cd0b7546c5a33d0",
+    "independent_audit.json": "80ae15d6b136c2d4f4d00d59f4543d4f6a3aeec9cfb281ab7ee5c856c49cb1a4",
+    "positive_gates.json": "3ca19b912e49c62c30cf40357cf027f4d3efc883906a662c253c384f05a39e71",
+    "pseudo_replication_repetitions.csv": "34ec66343ad6b9e7209d12983a3abb06ccc6c21b04a609341a4919e85eacc7c3"
+  },
+  "positive_result_gate": false,
+  "protocol_id": "FARC-R5-TREL-EXTENSIONS-V1.1",
+  "protocol_sha256": "33d82485cdf011100e20bbd9cdceb501f733932528c3d2711b13eb4087034848"
+}

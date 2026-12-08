@@ -1,0 +1,15 @@
+{
+  "files": {
+    "cell_maximum_retention_summary.csv": "86b4077988568e4580795ec72ed7e3490e27fe8205f83e2a3d8c2b5225efa41c",
+    "family_repetitions.csv": "11a58e57665bb4c7b780cde470958f4ac438807270a971ed63842c9a1753a286",
+    "independent_audit.json": "f42c390fa7081927a2640f3d2866c18564150084b6e419495773eb6d5e1b1d39",
+    "positive_gates.json": "3f8eab23e6336a7441146fee23ec1057d55b3d9256cfe1121566aa541e864311",
+    "summary.csv": "697fd33ae6238f79693d214a4af9049289b84d66c5c2c0616aeae57877458c0c"
+  },
+  "not_distributed": {
+    "cell_maximum_retentions.csv": "74225ff4c7b2350389414fc65f2271d36bd3393c0839f10d3048af6590a0500a"
+  },
+  "positive_result_gate": true,
+  "protocol_id": "FARC-R5-TREL-HOLM-V2",
+  "protocol_sha256": "4d2f93d0ec6401a48f38ca846d4d6310e2a77b1d7953200331077f40e623081d"
+}

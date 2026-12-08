@@ -1,0 +1,5 @@
+panel,method,repetitions,family_false_authorizations,family_false_authorization_rate,family_false_authorization_cp95_lower,family_false_authorization_cp95_upper,mean_active_cell_fraction,mean_max_retention_all_cells,family_authorization_rate
+safe_ordered,fixed_sequence_with_cell_bonferroni,4000,0,0.0,0.0,0.0009217947494830555,0.645640625,0.5313745727539062,1.0
+safe_ordered,uniform_3904_way_bonferroni,4000,0,0.0,0.0,0.0009217947494830555,0.95352734375,0.9449616088867188,1.0
+unsafe_constant,fixed_sequence_with_cell_bonferroni,4000,38,0.0095,0.006731288649015193,0.01301639048650888,0.0001484375,4.547119140625e-05,0.0095
+unsafe_constant,uniform_3904_way_bonferroni,4000,1,0.00025,6.3294319651334515e-06,0.0013921151219662678,3.90625e-06,2.13623046875e-06,0.00025

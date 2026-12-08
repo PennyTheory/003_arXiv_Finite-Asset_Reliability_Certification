@@ -1,0 +1,67 @@
+{
+  "controlled_recomputed": [
+    {
+      "family_authorization_rate": 1.0,
+      "family_false_authorization_cp95_lower": 0.0,
+      "family_false_authorization_cp95_upper": 0.0009217947494830555,
+      "family_false_authorization_rate": 0.0,
+      "mean_active_cell_fraction": 0.645640625,
+      "mean_max_retention_all_cells": 0.5313745727539062,
+      "method": "fixed_sequence_with_cell_bonferroni",
+      "panel": "safe_ordered"
+    },
+    {
+      "family_authorization_rate": 1.0,
+      "family_false_authorization_cp95_lower": 0.0,
+      "family_false_authorization_cp95_upper": 0.0009217947494830555,
+      "family_false_authorization_rate": 0.0,
+      "mean_active_cell_fraction": 0.95352734375,
+      "mean_max_retention_all_cells": 0.9449616088867188,
+      "method": "uniform_3904_way_bonferroni",
+      "panel": "safe_ordered"
+    },
+    {
+      "family_authorization_rate": 0.0095,
+      "family_false_authorization_cp95_lower": 0.006731288649015193,
+      "family_false_authorization_cp95_upper": 0.01301639048650888,
+      "family_false_authorization_rate": 0.0095,
+      "mean_active_cell_fraction": 0.0001484375,
+      "mean_max_retention_all_cells": 4.547119140625e-05,
+      "method": "fixed_sequence_with_cell_bonferroni",
+      "panel": "unsafe_constant"
+    },
+    {
+      "family_authorization_rate": 0.00025,
+      "family_false_authorization_cp95_lower": 6.3294319651334455e-06,
+      "family_false_authorization_cp95_upper": 0.0013921151219662678,
+      "family_false_authorization_rate": 0.00025,
+      "mean_active_cell_fraction": 3.90625e-06,
+      "mean_max_retention_all_cells": 2.13623046875e-06,
+      "method": "uniform_3904_way_bonferroni",
+      "panel": "unsafe_constant"
+    }
+  ],
+  "frontier_rows_verified": 216,
+  "protocol_id": "FARC-R5-TREL-EXTENSIONS-V1.1",
+  "pseudo_replication": {
+    "asset_false_authorization_one_sided_95_upper": 0.006277044410543223,
+    "asset_false_authorization_rate": 0.0044,
+    "conclusion": "VERIFIED_WITHIN_SCOPE",
+    "paired_excess_one_sided_95_lower": 0.267971368646487,
+    "paired_excess_rate": 0.2784,
+    "positive_gate": true,
+    "record_false_authorization_rate": 0.2828
+  },
+  "residual_risks": [
+    "The pseudo-replication magnitude belongs only to the frozen counterexample.",
+    "Fixed-sequence FWER validity does not imply a power advantage."
+  ],
+  "safe_fixed_minus_bonferroni": {
+    "conclusion": "REFUTED",
+    "mean_active_cell_fraction_difference": -0.30788671875,
+    "mean_retention_difference": -0.4135870361328125,
+    "two_sided_sign_test_p": 0.0
+  },
+  "scope": "emitted V1.1 rows, summaries, exact frontier, and gates",
+  "status": "VERIFIED_WITHIN_SCOPE"
+}

@@ -1,0 +1,7 @@
+condition,primary_planning_diagnosis,minimum_zero_error_tasks_for_certificate,best_observed_decisiveness_ratio,width_multiplier_to_make_22_tasks_decisive_optimistic,required_width_reduction_fraction_optimistic,additional_zero_error_tasks_from_current_retention,additional_task_plan_immediately_actionable,next_action
+nominal,operational_width_failure,22,0.3618099103971976,0.16618164341231756,0.8338183565876824,22,False,reduce task-cluster interval width on new development data or change and refreeze the action registry
+downsample_10x,operational_width_failure,22,0.30497962142359775,0.10081059682215583,0.8991894031778441,22,False,reduce task-cluster interval width on new development data or change and refreeze the action registry
+additive_noise,acquisition_corruption,22,0.3396204237693612,0.20329465861953785,0.7967053413804621,22,False,restore the registered acquisition state before collecting more task clusters
+linear_drift,acquisition_corruption,22,0.3947617592178999,0.21563693886043117,0.7843630611395689,22,False,restore the registered acquisition state before collecting more task clusters
+missing_force_channel,missing_channel,22,0.4054315941314253,0.1584587057618207,0.8415412942381792,22,False,restore the registered acquisition state before collecting more task clusters
+combined_degradation,acquisition_corruption,22,0.2881485559333601,0.09686207005398201,0.903137929946018,22,False,restore the registered acquisition state before collecting more task clusters

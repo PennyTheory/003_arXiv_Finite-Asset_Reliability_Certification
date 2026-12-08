@@ -1,0 +1,17 @@
+{
+  "anchor_median_absolute_error_ah": 0.007875452821707984,
+  "enhanced_cp95_one_sided_upper": 0.18103627252208462,
+  "enhanced_empirical_failure_rate": 0.0,
+  "enhanced_failures": 0,
+  "enhanced_median_absolute_error_ah": 0.005428681968299598,
+  "exact_lower_tail_pvalue_at_target": 0.035184372088831996,
+  "failure_tolerance_ah": 0.06,
+  "incremental_value_positive_gate": false,
+  "locked_certificate_positive_gate": true,
+  "median_absolute_error_improvement_ah": 0.0024467708534083865,
+  "physical_cells": 15,
+  "status": "VERIFIED_WITHIN_SCOPE",
+  "wilcoxon_nonzero_pairs": 15,
+  "wilcoxon_positive_rank_sum": 67.0,
+  "wilcoxon_two_sided_exact_pvalue": 0.7197265625
+}

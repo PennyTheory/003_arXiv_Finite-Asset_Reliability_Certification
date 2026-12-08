@@ -1,0 +1,44 @@
+{
+  "audit_id": "FARC-R5-UCONN-LOCKED-INDEPENDENT-V1",
+  "checks": [
+    {
+      "id": "HASHES",
+      "ok": true
+    },
+    {
+      "id": "KEYS",
+      "ok": true
+    },
+    {
+      "id": "ROW-RECOMPUTE",
+      "ok": true
+    },
+    {
+      "certificate_positive": true,
+      "cp95_upper": 0.1810362725220847,
+      "failures": 0,
+      "id": "CERTIFICATE-STATS",
+      "ok": true,
+      "pvalue": 0.03518437208883203
+    },
+    {
+      "id": "INCREMENTAL-STATS",
+      "incremental_value_positive": false,
+      "median_improvement_ah": 0.0024467708534083865,
+      "ok": true,
+      "wilcoxon_pvalue": 0.7197265625,
+      "wilcoxon_statistic": 67.0
+    },
+    {
+      "id": "OOD-STATIC-ISOLATION",
+      "ok": true
+    }
+  ],
+  "method": "row-level physical-cell recomputation, standard-library binomial sums and CDF inversion, and dynamic-programming exact signed-rank distribution",
+  "residual_risks": [
+    "The certificate is confined to the frozen 15-cell locked role, 0.06 Ah loss threshold, and 0.20 target risk.",
+    "The incremental DCIR-value gate failed.",
+    "OOD, external battery datasets, causal value, and deployment are not evaluated."
+  ],
+  "status": "VERIFIED_WITHIN_SCOPE"
+}

@@ -1,0 +1,4 @@
+method,repetitions,authorization_rate,false_authorization_rate,development_risk,deployment_risk,target_risk
+model-conditional posterior only,4000,0.133,0.133,0.05,0.25,0.1
+split-conformal marginal coverage only,4000,0.84725,0.84725,0.05,0.25,0.1
+FAR-C independent deployment calibration,4000,0.0,0.0,0.05,0.25,0.1

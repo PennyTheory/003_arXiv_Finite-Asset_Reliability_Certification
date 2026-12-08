@@ -1,0 +1,9 @@
+{
+  "evaluation_consumed": true,
+  "files": {
+    "locked_evaluation_cells.csv": "d5627af0791dea8afc1a7bd5dfc27d001136612c9f4d9e67b6505190cc51e1bd",
+    "policy_calibration_cells.csv": "f1bf28f230f029d5946e5db7f067dd4f7483d7fc218e07e21f2b8065f147aead",
+    "summary.json": "b86295b7b8a8e88c3de31f59b637a1e6a02c3941daf7fd2e3213d950b179393f"
+  },
+  "protocol_id": "FARC-R5-HAIRLAB-FRONTIER-V1"
+}

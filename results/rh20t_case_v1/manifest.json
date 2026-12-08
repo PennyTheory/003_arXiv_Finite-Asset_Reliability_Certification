@@ -1,0 +1,31 @@
+{
+  "active_conditions": [],
+  "condition_delta_bonferroni": 0.008333333333333333,
+  "evaluation_consumed": false,
+  "family_delta": 0.05,
+  "files": {
+    "condition_certificates.csv": "34d5dce07a6e8522f9d69b5bded7005b47ecf5f1379db6c78a6d037c4ab71afa",
+    "fit_summary.json": "d809e3c6914318adedeba05bd77fd705148163152f8e98c2cae9009cc5ec3c06",
+    "grouped_coverage.json": "e85dcc874175affa3add5eecec43bec6577e382a1887dcb6976aa96f8ad8efcf",
+    "width_and_evidence_planning.csv": "e8b649bb863ffd9623f71409bba34048a6ff0e73d3be953216a70d236c9a8519"
+  },
+  "not_distributed": {
+    "development_signal_value.json": "c76750a88c724fe21c6097ece8f38945e94559f03f145e4561f9fa5cef8124ae",
+    "interval_calibration_tasks.csv": "367e64b92bcbc1ac08099f6a72352db72b7f68f894403234e8347804ebd95dd1",
+    "policy_calibration_blocks.csv": "120115f7922c71e01279d5f1a966de80e4544c895d73bda1afbca65a9fda4a26",
+    "policy_calibration_tasks.csv": "48baaca3293ea0526d13ba836c56f28266e7bfbd8ffb02b989e1ed94d3adfba2",
+    "structural_exclusions.csv": "e49c2104206a195cfc50bd3b7e7695c6e53bd49990cf07c1c27d0d8f7d888b15"
+  },
+  "protocol_id": "FARC-R5-RH20T-CFG1-OPERATIONAL-LOAD-V1",
+  "registered_conditions": [
+    "nominal",
+    "downsample_10x",
+    "additive_noise",
+    "linear_drift",
+    "missing_force_channel",
+    "combined_degradation"
+  ],
+  "roles_csv_sha256": "cede4a880b8e37918f8677ceee6d013ff6590f59d809dc74b9960c6bf188b5ea",
+  "source_archive_sha256": "4a3c8e1c1b341563606305c524466c360ae94db434e30c5284a669be39803f99",
+  "target_task_risk": 0.2
+}

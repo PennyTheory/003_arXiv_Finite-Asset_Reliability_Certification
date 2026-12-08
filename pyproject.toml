@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "farc-certification"
+version = "1.0.0"
+description = "Finite-asset reliability certification and evidence planning"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.24,<3",
+  "pandas>=2.0,<4",
+  "scipy>=1.10,<2",
+  "matplotlib>=3.7,<4",
+  "cycler>=0.11,<1",
+  "scikit-learn>=1.4,<2",
+  "torch>=2.0,<3",
+  "PyWavelets>=1.4,<2",
+  "h5py>=3.8,<4",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7,<9"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

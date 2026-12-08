@@ -1,0 +1,12 @@
+{
+  "protocol_id": "FARC-R5-UCONN-SIGNAL-AUDIT-V1",
+  "statistical_unit": "physical_cell",
+  "ordering": "ascending SHA-256 of FARC-UCONN-ROLE-V1:<two-digit-cell-id> for cells 02-61",
+  "fit": ["16", "51", "55", "15", "40", "18", "61", "52", "23", "56", "49", "50", "57", "38", "02", "37", "46", "54", "17", "25"],
+  "development": ["33", "08", "58", "31", "19", "12", "26", "06", "07", "11"],
+  "policy_calibration": ["59", "44", "34", "21", "36", "39", "41", "14", "13", "48", "29", "42", "03", "24", "45"],
+  "locked_evaluation": ["27", "60", "30", "43", "35", "32", "20", "47", "28", "05", "53", "10", "22", "04", "09"],
+  "ood": ["62", "63", "64", "65"],
+  "excluded": [],
+  "nested_units": ["archive_partition", "rpt", "cycle", "protocol_step", "pulse", "timestamp", "row"]
+}

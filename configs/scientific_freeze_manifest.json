@@ -1,0 +1,33 @@
+{
+  "authoritative_result_manifests": {
+    "controlled_cost": "6f1d23ad7f77221de6b08dfe225a920e6a522a3eef7a48dafe1a6700614df067",
+    "controlled_factorial": "73b14b81cc0210ee721ce605e820541f65ae19a026262a87f73ea8135728979d",
+    "controlled_observability": "4c9fd50c1842d15af2eae0fca3dd575231a27e758a7a02afbcdbb12dcebf63f8",
+    "method_comparison": "f7d8da1108596dc1d7c7bcd0e1b72c67be626fd04c3c8215812da9dc699f1066",
+    "theory": "3565dc2adaa19caf6804bfcce793d45661840f971b67a49c1eaf17f3b644473c"
+  },
+  "frozen_at_utc": "2026-07-29T17:10:31Z",
+  "hairlab": {
+    "action_tolerance": 0.05,
+    "landmark_cycles": "1-50",
+    "result_manifest_sha256": "02911a699c1630adae6cce7bdc80f4e59afa426511dc2c323d576bc0420d49cf",
+    "result_summary_sha256": "b86295b7b8a8e88c3de31f59b637a1e6a02c3941daf7fd2e3213d950b179393f",
+    "roles": {
+      "fit": 28,
+      "interval_development": 14,
+      "locked_evaluation": 15,
+      "policy_calibration": 20
+    },
+    "roles_csv_sha256": "b9c4ff96efb4e5de0a46e1a1925d60cea1df64ed92403ee9fe266c8801fb247d",
+    "roles_manifest_sha256": "06848a09f1bef59b7a9b286657086bd327d54b0ac2b80d09e6dc825f92a5fd95",
+    "target_cycle": 100,
+    "target_risk": 0.2
+  },
+  "rh20t": {
+    "locked_evaluation_consumed": false,
+    "locked_task_count": 15,
+    "result_manifest_sha256": "1375543ebeb6b3a669c1b55390fdd1e73f9013a6bd72276f9be98a01d0dc3e01",
+    "roles_csv_sha256": "cede4a880b8e37918f8677ceee6d013ff6590f59d809dc74b9960c6bf188b5ea",
+    "roles_manifest_sha256": "790796cc5fc3b547eff462e422a0773bb8b294450f9b58ca5408e7e6f30d615c"
+  }
+}

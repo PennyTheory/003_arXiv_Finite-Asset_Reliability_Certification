@@ -1,0 +1,28 @@
+{
+  "certifiable_policy": "enhanced_capacity_dcir",
+  "dataset": "UConn-ISU-ILCC LFP/Gr",
+  "delta": 0.05,
+  "expected_units": 15,
+  "failure_definition": "absolute RPT10 capacity prediction error strictly greater than 0.06 Ah",
+  "failure_tolerance_ah": 0.06,
+  "forbidden_changes": [
+    "model",
+    "prediction",
+    "role",
+    "retention",
+    "failure tolerance",
+    "target risk",
+    "delta",
+    "median improvement threshold",
+    "paired test definition"
+  ],
+  "incremental_value_gate": "anchor median absolute error minus enhanced median absolute error is at least 0.005 Ah and paired two-sided exact Wilcoxon p-value is below 0.05",
+  "locked_certificate_gate": "enhanced one-sided 95% Clopper-Pearson upper failure-risk bound is at most 0.20",
+  "paired_comparator": "anchor_capacity",
+  "protocol_id": "FARC-R5-UCONN-LOCKED-EVALUATION-V1",
+  "retention": 1.0,
+  "role": "locked_evaluation",
+  "statistical_unit": "physical battery cell",
+  "target_failure_risk": 0.2,
+  "wilcoxon_definition": "remove exact zero paired absolute-error differences, assign average ranks to equal absolute differences, and enumerate every sign allocation; two-sided p is the fraction at least as far from the null mean rank sum"
+}

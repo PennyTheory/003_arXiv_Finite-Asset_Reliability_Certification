@@ -1,0 +1,11 @@
+{
+  "blocks": {
+    "covered": 103,
+    "total": 106
+  },
+  "condition": "nominal",
+  "tasks": {
+    "covered": 29,
+    "total": 32
+  }
+}

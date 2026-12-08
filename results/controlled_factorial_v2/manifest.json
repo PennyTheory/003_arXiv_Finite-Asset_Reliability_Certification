@@ -1,0 +1,28 @@
+{
+  "active_executable_policy_cells": 30,
+  "cell_count": 64,
+  "cell_delta_bonferroni": 0.00078125,
+  "family_delta": 0.05,
+  "files": {
+    "cell_certificates.csv": "617749dc1585c7e6abeddedd20a0a4e2cee78355a5e65a839915c16fa3995b2e",
+    "fixed_threshold_registry.csv": "aad3f0ee016d71fbe086770b5c82aa8222a264f1312797ba47e35ca0544f2d53",
+    "monotonicity_audit.csv": "fb66890c6ee3b124000d85167327a99ce8755f8f6f960c7fdd5951a4c929952f",
+    "raw_monotonicity_audit.csv": "cf697db593988eaac8526707e7294b26de22f0c45e0805fb9724c33996193639"
+  },
+  "minimum_zero_failure_units_worst_case_threshold": 107,
+  "monotonicity_violations": 0,
+  "not_distributed": {
+    "paired_assets.csv": "f29d2e61ab04da590310d08c3df22b0d3beb8da9d4f4e5e48af2bc581e18f786"
+  },
+  "paired_adjacent_comparisons": 192,
+  "positive_certified_retention_cells": 30,
+  "positive_raw_retention_cells": 31,
+  "protocol_id": "FARC-R5-CONTROLLED-FACTORIAL-V2",
+  "raw_monotonicity_violations": 15,
+  "seed": 523013,
+  "target_risk": 0.1,
+  "threshold_count_per_cell": 61,
+  "threshold_delta_bonferroni": 1.2807377049180328e-05,
+  "threshold_source": "precalibration_fixed_registry",
+  "unit_count": 256
+}

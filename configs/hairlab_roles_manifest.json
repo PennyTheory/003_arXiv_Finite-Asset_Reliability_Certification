@@ -1,0 +1,23 @@
+{
+  "assignment_inputs": [
+    "cohort",
+    "cell_id",
+    "eligible_100_cycle"
+  ],
+  "cell_count": 77,
+  "census_sha256": "c06678cf47134bbd5e7f0eee3aa7873e4e62dfd617e87a0298630ea2e843a613",
+  "prohibited_assignment_inputs": [
+    "capacity_ratio",
+    "cycle_life",
+    "waveform_features",
+    "target"
+  ],
+  "protocol_id": "FARC-R5-HAIRLAB-ROLES-V1",
+  "role_counts": {
+    "fit": 28,
+    "interval_development": 14,
+    "locked_evaluation": 15,
+    "policy_calibration": 20
+  },
+  "roles_sha256": "b9c4ff96efb4e5de0a46e1a1925d60cea1df64ed92403ee9fe266c8801fb247d"
+}

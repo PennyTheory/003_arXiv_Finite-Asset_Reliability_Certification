@@ -1,0 +1,154 @@
+{
+  "audit_id": "FARC-R5-TREL-AUDIT-2026-08-05",
+  "checks": [
+    {
+      "details": {
+        "verified_files": 28
+      },
+      "id": "IR-HASH",
+      "method": "exact SHA-256 comparison",
+      "status": "VERIFIED_WITHIN_SCOPE"
+    },
+    {
+      "details": {
+        "planning_rows": 3,
+        "power_rows": 49,
+        "sharpness_rows": 11
+      },
+      "id": "IR-THEORY",
+      "method": "direct probability laws and mass identities",
+      "status": "VERIFIED_WITHIN_SCOPE"
+    },
+    {
+      "details": {
+        "active_cells": 30,
+        "asset_rows": 16384,
+        "cells": 64,
+        "operational_violations": 0,
+        "raw_violations": 15,
+        "thresholds": 61
+      },
+      "id": "IR-FACTORIAL",
+      "method": "re-scan fixed numerical thresholds from emitted asset rows",
+      "status": "VERIFIED_WITHIN_SCOPE"
+    },
+    {
+      "details": {
+        "asset_rows": 64000,
+        "cells": 64,
+        "cost_benefit_cells": 22
+      },
+      "id": "IR-COST",
+      "method": "paired asset-row aggregation and independent Hoeffding radius",
+      "status": "VERIFIED_WITHIN_SCOPE"
+    },
+    {
+      "details": {
+        "scenarios": 2,
+        "unit_rows": 12000
+      },
+      "id": "IR-OBSERVABILITY",
+      "method": "categorical counts, Weissman radius, and exact world-risk endpoints",
+      "status": "VERIFIED_WITHIN_SCOPE"
+    },
+    {
+      "details": [
+        {
+          "authorization_conditional_mean_retention": 0.5250000000000001,
+          "authorization_rate": 0.005,
+          "false_authorization_cp95_lower": 0.0030567244542523604,
+          "false_authorization_cp95_upper": 0.0077115815278353435,
+          "false_authorization_rate": 0.005,
+          "false_authorizations": 20,
+          "method": "FAR-C simultaneous fixed registry",
+          "repetitions": 4000,
+          "unconditional_mean_retention": 0.002625
+        },
+        {
+          "authorization_conditional_mean_retention": 0.8399533618344345,
+          "authorization_rate": 0.64325,
+          "false_authorization_cp95_lower": 0.6281792643120637,
+          "false_authorization_cp95_upper": 0.6581112003613201,
+          "false_authorization_rate": 0.64325,
+          "false_authorizations": 2573,
+          "method": "empirical abstention without risk bound",
+          "repetitions": 4000,
+          "unconditional_mean_retention": 0.5403
+        },
+        {
+          "authorization_conditional_mean_retention": 1.0,
+          "authorization_rate": 0.387,
+          "false_authorization_cp95_lower": 0.37186817257282584,
+          "false_authorization_cp95_upper": 0.4022970855269016,
+          "false_authorization_rate": 0.387,
+          "false_authorizations": 1548,
+          "method": "overall accuracy gate",
+          "repetitions": 4000,
+          "unconditional_mean_retention": 0.387
+        },
+        {
+          "authorization_conditional_mean_retention": 0.6093896713615023,
+          "authorization_rate": 0.05325,
+          "false_authorization_cp95_lower": 0.04649531722466175,
+          "false_authorization_cp95_upper": 0.06066621238462603,
+          "false_authorization_rate": 0.05325,
+          "false_authorizations": 213,
+          "method": "uncorrected threshold selection",
+          "repetitions": 4000,
+          "unconditional_mean_retention": 0.03245
+        }
+      ],
+      "id": "IR-METHOD-COMPARISON",
+      "method": "repetition-key aggregation, exact binomial intervals, conditional retention decomposition",
+      "status": "VERIFIED_WITHIN_SCOPE"
+    },
+    {
+      "details": {
+        "locked_upper": 0.18103627252208462,
+        "policy_upper": 0.13910834066826516,
+        "role_counts": {
+          "fit": 28,
+          "interval_development": 14,
+          "locked_evaluation": 15,
+          "policy_calibration": 20
+        }
+      },
+      "id": "IR-HAIRLAB",
+      "method": "disjoint physical-cell roles and row-level certificate aggregation",
+      "status": "VERIFIED_WITHIN_SCOPE"
+    },
+    {
+      "details": {
+        "conditions": 6,
+        "evaluation_consumed": false,
+        "role_counts": {
+          "fit": 50,
+          "interval_calibration": 25,
+          "locked_evaluation": 15,
+          "policy_calibration": 32
+        }
+      },
+      "id": "IR-RH20T",
+      "method": "task-role and task-condition key aggregation",
+      "status": "VERIFIED_WITHIN_SCOPE"
+    }
+  ],
+  "production_imports_allowed": false,
+  "reopen_triggers": [
+    "authoritative result hash changes",
+    "claim definition or denominator changes",
+    "independent recomputation disagreement"
+  ],
+  "residual_risks": [
+    "Reaggregation verifies emitted rows, not unavailable raw-source semantics.",
+    "Synthetic frequencies do not establish field transport.",
+    "HAIRLAB remains a single-cohort forecast-release result under a lenient tolerance.",
+    "RH20T remains a negative task-level sensing case and has no locked evaluation result."
+  ],
+  "scope": "existing emitted results and frozen protocol identities only",
+  "status": "VERIFIED_WITHIN_SCOPE",
+  "tolerances": {
+    "deterministic_float_absolute": 5e-12,
+    "reported_monte_carlo_absolute_validation_error": 0.01
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "active_policy_cells": 30,
+  "all_refusal_cells": 34,
+  "calibration_seed": 523013,
+  "calibration_units_per_cell": 256,
+  "cost_benefit_authorized_cells": 22,
+  "cost_family_delta": 0.025,
+  "evaluation_seed": 823013,
+  "evaluation_units_per_cell": 1000,
+  "files": {
+    "cell_cost_certificates.csv": "203839b579fc6524b1d148561245f6ad3e238b2261c593b2eb201344e29db6c9"
+  },
+  "joint_total_delta": 0.05,
+  "not_distributed": {
+    "paired_evaluation_costs.csv": "d7b00e1c18c94330d6627a2a64c056ed0077af0aaa516b1fe7f488f4c2015c5e"
+  },
+  "protocol_id": "FARC-R5-CONTROLLED-COST-V2",
+  "registered_cell_count": 64,
+  "risk_family_delta": 0.025,
+  "threshold_source": "precalibration_fixed_registry"
+}

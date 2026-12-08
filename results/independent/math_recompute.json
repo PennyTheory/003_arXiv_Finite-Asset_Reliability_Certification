@@ -1,0 +1,34 @@
+{
+  "assumption_boundary": "Exact binomial coverage requires iid Bernoulli failures conditional on acceptance (or another design that proves the same binomial law); finite exchangeability alone is insufficient.",
+  "checks": {
+    "T-001_T-002": {
+      "minimum_coverage_margin": 3.5659413488708935e-07,
+      "n_max": 100,
+      "worst_grid_case": {
+        "coverage": 0.9500003565941348,
+        "n": 79,
+        "p": 0.858
+      },
+      "zero_failure_boundary_checks": 20
+    },
+    "T-004_T-005": {
+      "candidate_systems": 57332,
+      "labeled_posets_n_le_4": 242,
+      "tightening_checks": 57332
+    },
+    "T-006_T-007": {
+      "constructive_grid_checks": 5050
+    },
+    "T-008_T-011": {
+      "bounded_cost_random_checks": 20000,
+      "weissman_radius_checks": 135
+    }
+  },
+  "production_imports_allowed": false,
+  "residual_risks": [
+    "Finite enumeration supports but does not replace the written general proofs.",
+    "The Weissman guarantee is inherited from the cited inequality and requires a frozen finite category map."
+  ],
+  "status": "VERIFIED_WITHIN_SCOPE",
+  "tolerance": 5e-12
+}

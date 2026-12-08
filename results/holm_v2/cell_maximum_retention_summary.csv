@@ -1,0 +1,3 @@
+panel,method,mean_max_retention_all_cells
+safe_ordered,holm_step_down,0.9561779174804688
+safe_ordered,uniform_3904_way_bonferroni,0.9444678955078125

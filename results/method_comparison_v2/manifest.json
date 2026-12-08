@@ -1,0 +1,23 @@
+{
+  "files": {
+    "selection_comparison.csv": "6c3002fa23c0d9a893ce480af0f9f79ca8c59d55b7f48cc0ee7f99a2683ab156",
+    "selection_repetitions.csv": "c5a1b9012c85ad00247aaab27620ea6e06890ca15f0d245943970939b3392f97",
+    "shift_comparison.csv": "412331551762bfeb58d53516ee00aba5e6e0367b1d6579f08065cbb463b10954"
+  },
+  "primary_endpoint": "false_authorization_rate",
+  "protocol_id": "FARC-R5-METHOD-COMPARISON-V2",
+  "repetitions_per_panel": 4000,
+  "selection_methods": [
+    "FAR-C simultaneous fixed registry",
+    "empirical abstention without risk bound",
+    "overall accuracy gate",
+    "uncorrected threshold selection"
+  ],
+  "selection_seed": 913013,
+  "shift_methods": [
+    "model-conditional posterior only",
+    "split-conformal marginal coverage only",
+    "FAR-C independent deployment calibration"
+  ],
+  "shift_seed": 923013
+}

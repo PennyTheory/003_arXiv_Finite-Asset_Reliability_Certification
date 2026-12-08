@@ -1,0 +1,84 @@
+{
+  "controlled_cost": {
+    "cost_benefit_authorized_cells": 22,
+    "evaluation_retention_max": 0.985,
+    "evaluation_retention_min": 0.771,
+    "regret_upper_max": -0.01595019518386536,
+    "regret_upper_min": -0.1589501951838654,
+    "selective_risk_max": 0.0253807106598984,
+    "selective_risk_min": 0.0024968789013732
+  },
+  "controlled_factorial": {
+    "active_cells": 30,
+    "cell_count": 64,
+    "operational_monotonicity_violations": 0,
+    "paired_adjacent_comparisons": 192,
+    "raw_monotonicity_violations": 15,
+    "retention_max": 1.0,
+    "retention_min": 0.4765625
+  },
+  "controlled_observability": {
+    "high_policy_active": true,
+    "high_risk_upper_p": 0.07560320778084557,
+    "high_risk_upper_q": 0.07445455823289669,
+    "high_tv": 0.8895,
+    "low_policy_active": false,
+    "low_retention_ceiling": 0.11618682929152296,
+    "low_tv": 0.017000000000000015,
+    "low_tv_upper": 0.09294946343321837
+  },
+  "method_comparison": {
+    "selection_false_authorization": {
+      "FAR-C simultaneous fixed registry": 0.005,
+      "empirical abstention without risk bound": 0.64325,
+      "overall accuracy gate": 0.387,
+      "uncorrected threshold selection": 0.05325
+    },
+    "shift_false_authorization": {
+      "FAR-C independent deployment calibration": 0.0,
+      "model-conditional posterior only": 0.133,
+      "split-conformal marginal coverage only": 0.84725
+    }
+  },
+  "successor_gate_verification": {
+    "scope": "synthetic gate-logic and numerical-contract verification only",
+    "registered_seeds": [240805, 240806, 240807, 240808],
+    "bootstrap_seed": 240805,
+    "bootstrap_samples": 50000,
+    "confidence_level": 0.95,
+    "noninferiority_margin": 0.02,
+    "superiority_interval_upper_limit": 0.0,
+    "minimum_negative_seeds": 3,
+    "point_tolerance": 1e-12,
+    "interval_tolerance": 5e-7,
+    "domains": {
+      "battery": {
+        "physical_units": 111,
+        "seed_point_estimates": [-0.022523, -0.020270, -0.032883, -0.042793],
+        "repeated_seed_interval": [-0.041779, -0.017117],
+        "noninferior": true,
+        "superior": true
+      },
+      "bearing": {
+        "physical_units": 32,
+        "seed_point_estimates": [0.001563, -0.004688, -0.004688, 0.0],
+        "repeated_seed_interval": [-0.009375, 0.006250],
+        "noninferior": true,
+        "superior": false
+      },
+      "milling": {
+        "physical_units": 14,
+        "seed_point_estimates": [-0.013842, 0.001099, -0.010007, -0.009959],
+        "repeated_seed_interval": [-0.015127, -0.001719],
+        "noninferior": true,
+        "superior": true
+      }
+    },
+    "composite_successor_positive": true
+  },
+  "theory": {
+    "maximum_planning_validation_error": 0.0030592320007464258,
+    "maximum_sharpness_slack": 0.0,
+    "planning_repetitions": 20000
+  }
+}

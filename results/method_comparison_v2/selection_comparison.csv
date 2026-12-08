@@ -1,0 +1,5 @@
+method,repetitions,false_authorization_rate,mean_reported_retention,authorization_rate,true_risk,target_risk
+FAR-C simultaneous fixed registry,4000,0.005,0.002625,0.005,0.22,0.2
+empirical abstention without risk bound,4000,0.64325,0.5403,0.64325,0.22,0.2
+overall accuracy gate,4000,0.387,0.387,0.387,0.22,0.2
+uncorrected threshold selection,4000,0.05325,0.03245,0.05325,0.22,0.2

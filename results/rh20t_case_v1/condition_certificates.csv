@@ -1,0 +1,7 @@
+condition,sensor_state,sensor_refusal_required,policy_active,raw_retained_tasks,raw_task_retention,candidate_retained_tasks,candidate_task_retention,mean_interval_half_width,operational_safe_retention,failures,accepted_units,empirical_risk,risk_upper,target_risk,certificate_deficit,certified,minimum_certifiable_risk,maximum_allowable_failures_at_current_n,failure_reduction_required_at_current_n,additional_zero_error_units_required,optimistic_final_accepted_units
+nominal,sensor_state_ok,False,False,0,0.0,0,0.0,0.7414974500515039,0.0,0,0,,1.0,0.2,0.8,False,1.0,,,22,22
+downsample_10x,sensor_state_ok,False,False,0,0.0,0,0.0,0.8355341356067634,0.0,0,0,,1.0,0.2,0.8,False,1.0,,,22,22
+additive_noise,acquisition_corruption,True,False,0,0.0,0,0.0,0.9191672569833517,0.0,0,0,,1.0,0.2,0.8,False,1.0,,,22,22
+linear_drift,acquisition_corruption,True,False,0,0.0,0,0.0,0.8354292070678286,0.0,0,0,,1.0,0.2,0.8,False,1.0,,,22,22
+missing_force_channel,missing_channel,True,False,0,0.0,0,0.0,0.715647478051767,0.0,0,0,,1.0,0.2,0.8,False,1.0,,,22,22
+combined_degradation,acquisition_corruption,True,False,0,0.0,0,0.0,0.9806854855421678,0.0,0,0,,1.0,0.2,0.8,False,1.0,,,22,22

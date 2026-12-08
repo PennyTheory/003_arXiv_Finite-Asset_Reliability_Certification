@@ -1,0 +1,35 @@
+{
+  "controlled_design": {
+    "bonferroni_delta": 1.2807377049180328e-05,
+    "cell_delta": 0.00078125,
+    "fixed_sequence_first_accepted": 68,
+    "fixed_sequence_first_threshold": 2.35,
+    "fixed_sequence_testable_threshold_count": 48,
+    "fixed_sequence_zero_failure_minimum": 68,
+    "threshold_count": 61
+  },
+  "controlled_gates": {
+    "safe_active_cell_fraction_difference_ge_0_10": false,
+    "safe_active_cell_fraction_sign_test_p": 0.0,
+    "safe_active_cell_fraction_sign_test_p_lt_0_05": true,
+    "safe_mean_active_cell_fraction_difference": -0.30788671875,
+    "safe_mean_retention_difference": -0.4135870361328125,
+    "safe_mean_retention_difference_ge_0_10": false,
+    "unsafe_fixed_sequence_cp95_upper_le_0_05": true
+  },
+  "positive_result_gate": false,
+  "protocol_id": "FARC-R5-TREL-EXTENSIONS-V1.1",
+  "pseudo_replication": {
+    "asset_false_authorization_one_sided_95_upper": 0.006277044410543223,
+    "asset_false_authorization_rate": 0.0044,
+    "asset_false_authorizations": 22,
+    "asset_upper_le_0_05": true,
+    "paired_excess_lower_gt_0_10": true,
+    "paired_excess_one_sided_95_lower": 0.267971368646487,
+    "paired_excess_rate": 0.2784,
+    "record_false_authorization_rate": 0.2828,
+    "record_false_authorizations": 1414,
+    "record_only_excess_count": 1392,
+    "repetitions": 5000
+  }
+}

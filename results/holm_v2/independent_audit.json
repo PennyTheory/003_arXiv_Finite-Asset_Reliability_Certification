@@ -1,0 +1,88 @@
+{
+  "containment_failures": 0,
+  "method": "independent seed regeneration plus emitted-row comparison",
+  "positive_result_gate": true,
+  "protocol_id": "FARC-R5-TREL-HOLM-V2",
+  "residual_risks": [
+    "The controlled gain is specific to the frozen family and generator.",
+    "Holm is established prior art and is not a novel theorem contribution.",
+    "Real-data use still requires a fixed registry and physical-unit-valid p-values."
+  ],
+  "safe_differences": {
+    "active_cell_fraction": {
+      "mean_difference": 0.01148828125,
+      "minimum_difference": 0.0,
+      "sign_test_p": 0.0
+    },
+    "mean_max_retention_all_cells": {
+      "mean_difference": 0.01171002197265625,
+      "minimum_difference": 0.0,
+      "sign_test_p": 0.0
+    }
+  },
+  "status": "VERIFIED_WITHIN_SCOPE",
+  "summary_checks": [
+    {
+      "family_false_authorization_cp95_lower": 0.0,
+      "family_false_authorization_cp95_upper": 0.0009217947494830555,
+      "family_false_authorization_rate": 0.0,
+      "mean_active_cell_fraction": 0.96471484375,
+      "mean_max_retention_all_cells": 0.9561779174804688,
+      "mean_rejected_policies": 1768.51475,
+      "method": "holm_step_down",
+      "panel": "safe_ordered"
+    },
+    {
+      "family_false_authorization_cp95_lower": 0.0,
+      "family_false_authorization_cp95_upper": 0.0009217947494830555,
+      "family_false_authorization_rate": 0.0,
+      "mean_active_cell_fraction": 0.9532265625,
+      "mean_max_retention_all_cells": 0.9444678955078125,
+      "mean_rejected_policies": 1618.0455,
+      "method": "uniform_3904_way_bonferroni",
+      "panel": "safe_ordered"
+    },
+    {
+      "family_false_authorization_cp95_lower": 0.001373564650108403,
+      "family_false_authorization_cp95_upper": 0.004915170093665527,
+      "family_false_authorization_rate": 0.00275,
+      "mean_active_cell_fraction": 4.296875e-05,
+      "mean_max_retention_all_cells": 2.91748046875e-05,
+      "mean_rejected_policies": 0.00675,
+      "method": "holm_step_down",
+      "panel": "unsafe_boundary"
+    },
+    {
+      "family_false_authorization_cp95_lower": 0.001373564650108403,
+      "family_false_authorization_cp95_upper": 0.004915170093665527,
+      "family_false_authorization_rate": 0.00275,
+      "mean_active_cell_fraction": 4.296875e-05,
+      "mean_max_retention_all_cells": 2.91748046875e-05,
+      "mean_rejected_policies": 0.00675,
+      "method": "uniform_3904_way_bonferroni",
+      "panel": "unsafe_boundary"
+    },
+    {
+      "family_false_authorization_cp95_lower": 0.0,
+      "family_false_authorization_cp95_upper": 0.0009217947494830555,
+      "family_false_authorization_rate": 0.0,
+      "mean_active_cell_fraction": 0.0,
+      "mean_max_retention_all_cells": 0.0,
+      "mean_rejected_policies": 0.0,
+      "method": "holm_step_down",
+      "panel": "unsafe_clear"
+    },
+    {
+      "family_false_authorization_cp95_lower": 0.0,
+      "family_false_authorization_cp95_upper": 0.0009217947494830555,
+      "family_false_authorization_rate": 0.0,
+      "mean_active_cell_fraction": 0.0,
+      "mean_max_retention_all_cells": 0.0,
+      "mean_rejected_policies": 0.0,
+      "method": "uniform_3904_way_bonferroni",
+      "panel": "unsafe_clear"
+    }
+  ],
+  "verified_cell_rows": 1536000,
+  "verified_family_rows": 24000
+}

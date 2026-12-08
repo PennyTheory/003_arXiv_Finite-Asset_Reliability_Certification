@@ -1,0 +1,34 @@
+{
+  "audit_id": "FARC-R5-POLICY-CALIBRATION-INDEPENDENT-V1.1",
+  "checks": [
+    {
+      "id": "U-HASHES",
+      "ok": true
+    },
+    {
+      "id": "U-KEYS",
+      "ok": true
+    },
+    {
+      "id": "U-ROWS",
+      "ok": true
+    },
+    {
+      "certificate_positive": true,
+      "cp95_upper": 0.1810362725220847,
+      "failures": 0,
+      "id": "U-STATS-GATE",
+      "ok": true,
+      "pvalue": 0.03518437208883203
+    },
+    {
+      "id": "U-LOCKED-STATIC-ISOLATION",
+      "ok": true
+    }
+  ],
+  "method": "Independent physical-cell recomputation with exact binomial sums and CDF inversion.",
+  "residual_risks": [
+    "Four policy-calibration outcome rows were previewed after the rules and predictions were frozen and before the calibration runner was frozen. Locked and out-of-domain outcomes were unopened at the calibration stage."
+  ],
+  "status": "VERIFIED_WITHIN_SCOPE"
+}

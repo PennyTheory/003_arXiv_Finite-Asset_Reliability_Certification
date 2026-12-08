@@ -1,0 +1,3 @@
+scenario,observability_units_per_world,empirical_tv,tv_lower,tv_upper,tv_delta,target_risk,requested_retention,retention_ceiling,observability_passed,risk_units_per_world,P_failures,Q_failures,P_risk_upper,Q_risk_upper,risk_delta_per_world,risk_passed,policy_active,operational_retention,primary_outcome
+low_observability,2000,0.017000000000000015,0.0,0.09294946343321837,0.0125,0.1,0.8,0.11618682929152296,False,1000,473,499,0.5129843090283418,0.5389230681240162,0.00625,False,False,0.0,observability_failure
+high_observability,2000,0.8895,0.8135505365667816,0.9654494634332184,0.0125,0.1,0.8,1.0,True,1000,55,54,0.07560320778084557,0.07445455823289669,0.00625,True,True,1.0,active

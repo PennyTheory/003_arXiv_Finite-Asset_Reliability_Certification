@@ -1,0 +1,20 @@
+{
+  "active_scenarios": 1,
+  "files": {
+    "scenario_certificates.csv": "4edd4fb1affaaf970aafa0f414882951774dca4ef7dc319f261e4e6d1b97028e"
+  },
+  "joint_total_delta": 0.05,
+  "not_distributed": {
+    "independent_role_units.csv": "da0e9663011208c73eadebc40b203af7a761b28e1dd3a652f6a8cbc316fc8846"
+  },
+  "observability_family_delta": 0.025,
+  "observability_seed": 533013,
+  "observability_stops": 1,
+  "observability_units_per_world": 2000,
+  "protocol_id": "FARC-R5-CONTROLLED-OBSERVABILITY-V2",
+  "requested_retention": 0.8,
+  "risk_family_delta": 0.025,
+  "risk_seed": 833013,
+  "risk_units_per_world": 1000,
+  "target_risk": 0.1
+}

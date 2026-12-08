@@ -1,0 +1,27 @@
+{
+  "protocol_id": "FARC-R5-TREL-HOLM-V2",
+  "status": "FROZEN_BEFORE_CODE_AND_EXECUTION",
+  "alpha": 0.1,
+  "family_delta": 0.05,
+  "cells": 64,
+  "thresholds": {"start": 0.0, "stop": 3.0, "step": 0.05},
+  "assets_per_cell": 256,
+  "repetitions_per_panel": 4000,
+  "seed": 1861303,
+  "score_grid": "deterministic quantiles on [0,3.2]",
+  "panels": {
+    "safe_ordered": "p(score)=0.035-(0.033/3.2)*score",
+    "unsafe_boundary": "p(score)=0.1001",
+    "unsafe_clear": "p(score)=0.12"
+  },
+  "methods": ["holm_step_down", "uniform_3904_way_bonferroni"],
+  "positive_gate": {
+    "holm_contains_bonferroni_every_family": true,
+    "unsafe_point_max": 0.05,
+    "unsafe_cp95_upper_max": 0.06,
+    "safe_active_cell_fraction_gain_min": 0.01,
+    "safe_mean_retention_gain_min": 0.01,
+    "paired_sign_test_p_max": 0.05,
+    "independent_absolute_tolerance": 5e-12
+  }
+}

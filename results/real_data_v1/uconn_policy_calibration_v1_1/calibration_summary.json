@@ -1,0 +1,11 @@
+{
+  "certificate_positive_gate": true,
+  "cp95_one_sided_upper": 0.18103627252208462,
+  "empirical_failure_rate": 0.0,
+  "exact_lower_tail_pvalue_at_target": 0.035184372088831996,
+  "failure_tolerance_ah": 0.06,
+  "failures": 0,
+  "physical_cells": 15,
+  "policy": "enhanced_capacity_dcir",
+  "procedural_limitation": "Four policy-calibration outcome rows were previewed after the rules and predictions were frozen and before the calibration runner was frozen. Locked and out-of-domain outcomes were unopened at the calibration stage."
+}

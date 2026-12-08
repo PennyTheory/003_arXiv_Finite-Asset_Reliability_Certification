@@ -1,0 +1,38 @@
+{
+  "containment_failures": 0,
+  "holm_contains_bonferroni_every_family": true,
+  "positive_result_gate": true,
+  "protocol_id": "FARC-R5-TREL-HOLM-V2",
+  "safe_differences": {
+    "active_cell_fraction": {
+      "mean_difference": 0.01148828125,
+      "minimum_difference": 0.0,
+      "negative_families": 0,
+      "positive_families": 2112,
+      "ties": 1888,
+      "two_sided_sign_test_p": 0.0
+    },
+    "mean_max_retention_all_cells": {
+      "mean_difference": 0.01171002197265625,
+      "minimum_difference": 0.0,
+      "negative_families": 0,
+      "positive_families": 3711,
+      "ties": 289,
+      "two_sided_sign_test_p": 0.0
+    }
+  },
+  "unsafe": {
+    "unsafe_boundary": {
+      "cp95_upper": 0.004915170093665527,
+      "point_estimate": 0.00275,
+      "point_le_0_05": true,
+      "upper_le_0_06": true
+    },
+    "unsafe_clear": {
+      "cp95_upper": 0.0009217947494830555,
+      "point_estimate": 0.0,
+      "point_le_0_05": true,
+      "upper_le_0_06": true
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "baseline_feature_count": 70,
+  "conformal_miscoverage": 0.1,
+  "conformal_quantile": 0.5450850276225535,
+  "conformal_rank": 24,
+  "fit_baseline_rmse": 0.13258605343951932,
+  "fit_blocks": 158,
+  "fit_eligible_episodes": 1536,
+  "fit_full_rmse": 0.11898458386057868,
+  "fit_tasks": 50,
+  "force_channel_scale": [
+    0.050570606671681714,
+    0.050094622760353286,
+    0.1484495493651221,
+    0.0032270738206082224,
+    0.0034971598893160996,
+    0.0008721352223825516
+  ],
+  "full_feature_count": 100,
+  "interval_calibration_tasks": 25,
+  "overload_threshold_fit_target_q75": 0.7282394053439395,
+  "ridge_penalty": 10.0
+}

@@ -1,0 +1,18 @@
+{
+  "assignment_origin": "preexisting_frozen_outcome_blind_registry",
+  "eligible_task_count": 122,
+  "excluded_tasks": [
+    "task_0001",
+    "task_0002"
+  ],
+  "protocol_id": "FARC-R5-RH20T-RETAINED-ROLES-V1",
+  "role_counts": {
+    "fit": 50,
+    "interval_calibration": 25,
+    "locked_evaluation": 15,
+    "policy_calibration": 32
+  },
+  "roles_csv_sha256": "cede4a880b8e37918f8677ceee6d013ff6590f59d809dc74b9960c6bf188b5ea",
+  "source_archive_sha256": "4a3c8e1c1b341563606305c524466c360ae94db434e30c5284a669be39803f99",
+  "source_episodes_csv_sha256": "5f5a56b67a242c05b6c72a6e03a5b80972539e14a4714b7d5ce4e98566b250e3"
+}

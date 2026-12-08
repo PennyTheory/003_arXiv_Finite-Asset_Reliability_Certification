@@ -1,0 +1,17 @@
+{
+  "files": {
+    "locked_cell_results.csv": "7192d903f719465bea2f0198543083c5d2903d1c87510f8fc4dabb78a6099ff3",
+    "locked_summary.json": "6a1ce591239147f36b4e0062bce21e11fd88f200e7d06af251000e1271c7ea88"
+  },
+  "historical_digests": {
+    "protocol_sha256": "c6557a8b45da6aa1fb4f37e925c56fa9863eb01aa01e7fe07cb158481eaa5eca",
+    "runner_sha256": "660a3daa98f7a341cbe4f7bd4bd123e17086ba4ab315efa27643b32522706c86"
+  },
+  "input_sha256": {
+    "outcomes": "bd2f2d4564039488d315e463861fa0b324509b82e5fbc31474d437750309c456",
+    "predictions": "2eb10a0bf3f546d2da00e30e6e3902ec651e99fc1f5fce6add8f06c817152bbf"
+  },
+  "protocol_id": "FARC-R5-UCONN-LOCKED-EVALUATION-V1",
+  "protocol_sha256": "c9b3ce963339af215baba1db23814dcdfbc9314ff88261919a56b416ceae87ce",
+  "runner_sha256": "9d1704511db5259c72553feb92a6b613329a4aa8269a8ef93a7d1f98841578ae"
+}
